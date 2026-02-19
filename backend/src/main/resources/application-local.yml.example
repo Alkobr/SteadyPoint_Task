@@ -1,0 +1,6 @@
+# Copy this file to application-local.yml and set your MySQL password.
+# application-local.yml is gitignored and will be loaded automatically.
+
+spring:
+  datasource:
+    password: YOUR_MYSQL_PASSWORD_HERE
